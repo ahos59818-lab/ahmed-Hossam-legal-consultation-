@@ -1,0 +1,1074 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl" data-theme="light">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="color-scheme" content="light only">
+<title>الموسوعة القانونية الشاملة - المحامي أحمد حسام</title>
+<meta name="description" content="دليل قانوني تفاعلي في السب والقذف والآداب والصلح والتنازل والأسرة والطلاق وفق التشريعات المصرية.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700&family=Amiri:wght@700&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light;--bg:#eef1f3;--sf:#fff;--ink:#15212b;--mute:#566573;--line:#d5dce1;--pri:#0f4c4a;--pri-ink:#fff;--acc:#a67c1f;--soft:#e6efee;--shadow:0 1px 2px rgba(0,0,0,.06)}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#000;--sf:#0b0b0b;--ink:#f1e9d2;--mute:#b3a67f;--line:#2e2512;--pri:#d9b45a;--pri-ink:#0b0b0b;--acc:#e8cf85;--soft:#17130a;--shadow:none;--gold:linear-gradient(135deg,#8c6b24 0%,#e8cf85 35%,#b8923a 62%,#f4e2a3 100%)}
+*{box-sizing:border-box;margin:0;padding:0;font-family:Cairo,Tahoma,Arial,sans-serif}
+html{-webkit-text-size-adjust:100%}
+body{background:var(--bg);color:var(--ink);font-size:15px;line-height:1.7;padding-bottom:84px}
+button{cursor:pointer;color:inherit;background:none;border:0;font-size:inherit}
+:focus-visible{outline:3px solid var(--acc);outline-offset:2px}
+header.top{background:var(--pri);color:var(--pri-ink);padding:10px 12px 8px}.stick{position:sticky;top:0;z-index:20;background:var(--pri);color:var(--pri-ink);padding:0 12px}.banner{width:min(100%,290px);margin:10px auto 2px;border-radius:12px;overflow:hidden;background:#000;line-height:0;border:1px solid rgba(255,255,255,.22);box-shadow:0 4px 14px rgba(0,0,0,.35)}.banner img{display:block;width:100%;height:auto}
+.wrap{max-width:960px;margin:0 auto}
+.brand-row{display:flex;align-items:center;gap:10px}
+.brand{flex:1}
+.brand h1{font-size:17px;font-weight:700;line-height:1.4}
+.brand p{font-size:12px;opacity:.85}
+.icon-btn{width:44px;height:44px;border-radius:50%;font-size:20px;color:inherit;border:1px solid rgba(255,255,255,.35)}
+:root[data-theme="dark"] .icon-btn{border-color:rgba(0,0,0,.3)}
+#q{width:100%;margin-top:8px;height:46px;border-radius:10px;border:0;padding:0 14px;font-size:15px;background:var(--sf);color:var(--ink)}
+.tabs{display:flex;gap:2px;margin-top:8px}
+.tab-btn{flex:1 1 0;min-width:0;min-height:48px;padding:4px 3px;font-weight:600;font-size:12.5px;line-height:1.3;color:inherit;opacity:.8;border-bottom:3px solid transparent;white-space:normal}
+.tab-btn.active{opacity:1;border-bottom-color:var(--acc)}
+main{max-width:960px;margin:0 auto;padding:12px}
+.tab-panel{display:none}
+.tab-panel.active{display:grid;grid-template-columns:1fr;gap:12px;align-content:start}
+.grid-row{display:contents}
+@media(min-width:700px){.tab-panel.active{grid-template-columns:1fr 1fr}.tab-panel.active.single{grid-template-columns:1fr}}
+.section-box{background:var(--sf);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);overflow:hidden}
+.section-header{font-weight:700;font-size:15px;padding:10px 14px;border-bottom:1px solid var(--line);border-inline-start:4px solid var(--acc)}
+.items-list{display:flex;flex-direction:column}
+.crime-btn{display:flex;align-items:center;justify-content:space-between;gap:10px;min-height:52px;padding:8px 14px;border-top:1px solid var(--line);cursor:pointer}
+.items-list .crime-btn:first-child{border-top:0}
+.crime-btn:hover,.crime-btn:active{background:var(--soft)}
+.crime-name{font-weight:600}
+.crime-art{font-size:12.5px;color:var(--mute);white-space:nowrap}
+.crime-tab{display:block;font-size:12px;color:var(--mute);font-weight:400}
+.now-row td{background:var(--soft)}.new-row td{border-inline-start:4px solid var(--acc)}.note-line{font-size:12.5px;color:var(--mute);padding:2px 2px 10px;line-height:1.6}
+.pill{border:1px solid var(--pri);color:var(--pri);border-radius:999px;padding:6px 16px;font-weight:600;min-height:44px}
+.empty{padding:28px 12px;text-align:center;color:var(--mute)}
+.list-card{background:var(--sf);border:1px solid var(--line);border-radius:12px;overflow:hidden}
+.list-card .crime-btn:first-child{border-top:0}
+/* contact bar */
+.contact{position:fixed;inset:auto 0 0 0;z-index:15;background:var(--sf);border-top:1px solid var(--line);padding:8px 12px calc(8px + env(safe-area-inset-bottom,0px))}
+.contact .wrap{display:flex;align-items:center;gap:8px}
+.contact .who{flex:1;font-size:13px;line-height:1.4}
+.contact .who b{display:block;font-size:14px}
+.contact a{display:flex;align-items:center;justify-content:center;min-height:44px;padding:0 16px;border-radius:10px;font-weight:700;text-decoration:none}
+.wa{background:#1b8a4b;color:#fff}
+.call{border:1px solid var(--pri);color:var(--pri)}
+/* modal */
+.modal-overlay{position:fixed;inset:0;z-index:50;background:rgba(0,0,0,.55);display:none}
+.modal-overlay.open{display:flex;align-items:stretch;justify-content:center}
+.modal-card{background:var(--sf);width:100%;max-width:680px;display:flex;flex-direction:column;min-height:0}
+@media(min-width:700px){.modal-overlay.open{align-items:center}.modal-card{height:auto;max-height:90vh;border-radius:14px;overflow:hidden}}
+.modal-top{display:flex;align-items:center;gap:8px;padding:8px 10px;border-bottom:1px solid var(--line)}
+.modal-top .ttl{flex:1;min-width:0}
+.modal-top h2{font-size:16px;line-height:1.4}
+.meta{display:flex;gap:8px;align-items:center;flex-wrap:wrap;margin-top:2px;font-size:12.5px;color:var(--mute)}
+.badge{border:1px solid var(--acc);color:var(--acc);border-radius:6px;padding:0 8px;font-weight:600}
+.close-x{width:48px;height:48px;border-radius:50%;font-size:22px;background:var(--soft);flex-shrink:0}
+.fav-btn{width:44px;height:44px;font-size:24px;flex-shrink:0;color:var(--mute)}
+.fav-btn.on{color:var(--acc)}
+.modal-scroll{flex:1;overflow-y:auto;padding:12px 14px;min-height:0;-webkit-overflow-scrolling:touch}
+.detail-table{width:100%;border-collapse:collapse}
+.detail-table td{padding:10px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+.detail-label{width:32%;font-weight:700;color:var(--pri)}
+.actions{display:flex;gap:8px;margin:14px 0}
+.actions .pill{flex:1}
+.notes-box{background:var(--soft);border-radius:10px;padding:10px}
+.notes-title{font-weight:700;font-size:14px;margin-bottom:8px}
+.note-input-row{display:flex;gap:6px}
+.note-input{flex:1;min-width:0;height:44px;border:1px solid var(--line);border-radius:8px;padding:0 10px;background:var(--sf);color:var(--ink)}
+.note-add-btn{background:var(--pri);color:var(--pri-ink);border-radius:8px;padding:0 18px;font-weight:700}
+.notes-list{list-style:none;margin-top:8px}
+.note-item{display:flex;justify-content:space-between;gap:8px;align-items:flex-start;padding:6px 0;border-top:1px solid var(--line)}
+.note-del-btn{color:#b3261e;font-size:13px;min-height:36px;padding:0 6px}
+.modal-nav{display:flex;gap:8px;padding:8px 10px calc(8px + env(safe-area-inset-bottom,0px));border-top:1px solid var(--line)}
+.modal-nav button{flex:1;min-height:48px;border-radius:10px;font-weight:700;border:1px solid var(--line)}
+.modal-nav .nav-close{background:var(--pri);color:var(--pri-ink);border-color:var(--pri)}
+.modal-nav button:disabled{opacity:.35;cursor:default}
+#toast{position:fixed;inset:auto 0 100px 0;margin:auto;width:max-content;max-width:90%;background:#222;color:#fff;padding:8px 16px;border-radius:999px;z-index:99;opacity:0;pointer-events:none;transition:opacity .2s}
+#toast.show{opacity:1}
+@media print{
+ header.top,.stick,main,.contact,.modal-top .close-x,.fav-btn,.actions,.notes-box,.modal-nav,#toast{display:none!important}
+ body{background:#fff;padding:0}
+ .modal-overlay,.modal-overlay.open{position:static;background:none;display:block}
+ .modal-card{max-height:none;box-shadow:none}
+ .modal-scroll{overflow:visible}
+ .modal-top{display:block}
+}
+
+
+/* ===== التجاوب: موبايل / تابلت / كمبيوتر ===== */
+header.top,.stick,main{padding-inline:max(12px,env(safe-area-inset-left),env(safe-area-inset-right))}
+.contact{padding-inline:max(12px,env(safe-area-inset-left),env(safe-area-inset-right))}
+@media(max-width:360px){.brand h1{font-size:15px}.tab-btn{font-size:11.5px}.crime-art{font-size:11.5px}.banner{width:min(100%,250px)}}
+@media(min-width:700px){
+ body{font-size:16px}
+ .brand h1{font-size:21px}.brand p{font-size:13.5px}
+ .banner{width:min(100%,360px)}
+ .tab-btn{font-size:14.5px;min-height:52px}
+ main{padding-top:18px;padding-bottom:18px}
+ .section-header{font-size:16px}
+ .detail-table td{padding:12px 10px}
+}
+@media(min-width:1024px){
+ .wrap,main{max-width:1100px}
+ .banner{width:min(100%,420px)}
+ #q{height:50px;font-size:16px;max-width:680px;display:block;margin-inline:auto}
+ .tabs{max-width:900px;margin-inline:auto}
+ .tab-btn{font-size:15px}
+ .tab-panel.active{gap:16px}
+ .crime-btn{min-height:56px}
+ .modal-card{max-width:760px}
+ .contact .wrap{max-width:1100px}
+}
+@media(min-width:700px) and (hover:hover){.crime-btn{transition:background .15s}}
+@media(max-height:480px) and (orientation:landscape){.banner{display:none}}
+
+/* ===== الوضع الليلي: أسود وذهبي ===== */
+:root[data-theme="dark"] body{background:#000}
+:root[data-theme="dark"] header.top,:root[data-theme="dark"] .stick{background:#000;color:#e8cf85}:root[data-theme="dark"] .stick{border-bottom:1px solid #3a2f14}:root[data-theme="dark"] .banner{border-color:#b8923a}
+:root[data-theme="dark"] .brand h1,:root[data-theme="dark"] .section-header,:root[data-theme="dark"] .modal-top h2{font-family:Amiri,Cairo,serif;font-weight:700}
+:root[data-theme="dark"] .brand h1{font-size:19px;background:var(--gold);-webkit-background-clip:text;background-clip:text;color:transparent}
+:root[data-theme="dark"] .brand p{color:#b3a67f;opacity:1}
+:root[data-theme="dark"] .icon-btn{color:#e8cf85;border-color:#b8923a}
+:root[data-theme="dark"] #q{background:#0d0d0d;color:var(--ink);border:1px solid #3a2f14}
+:root[data-theme="dark"] .tabs{background:var(--gold);border-radius:10px;padding:0 4px;margin-bottom:10px}
+:root[data-theme="dark"] .tab-btn{color:#0b0b0b;opacity:.72}
+:root[data-theme="dark"] .tab-btn.active{opacity:1;border-bottom-color:#000}
+:root[data-theme="dark"] .section-box,:root[data-theme="dark"] .list-card{background:#0a0a0a;border:1px solid #3a2f14}
+:root[data-theme="dark"] .section-header{color:#e8cf85;font-size:17px;border-bottom-color:#2e2512;border-inline-start-color:#d9b45a}
+:root[data-theme="dark"] .crime-btn{border-top-color:#2e2512}
+:root[data-theme="dark"] .crime-btn:hover,:root[data-theme="dark"] .crime-btn:active{background:#17130a}
+:root[data-theme="dark"] .crime-art,:root[data-theme="dark"] .crime-tab{color:#b3a67f}
+:root[data-theme="dark"] .pill{background:transparent;border-color:#b8923a;color:#e8cf85}
+:root[data-theme="dark"] .contact{background:#000;border-top-color:#3a2f14}
+:root[data-theme="dark"] .contact .who b{color:#e8cf85}
+:root[data-theme="dark"] .wa{background:var(--gold);color:#000}
+:root[data-theme="dark"] .call{border-color:#b8923a;color:#e8cf85}
+:root[data-theme="dark"] .modal-card{background:#0a0a0a;border:1px solid #3a2f14}
+:root[data-theme="dark"] .modal-top,:root[data-theme="dark"] .modal-nav{border-color:#2e2512}
+:root[data-theme="dark"] .modal-top h2,:root[data-theme="dark"] .detail-label{color:#e8cf85}
+:root[data-theme="dark"] .detail-table td{border-bottom-color:#2e2512}
+:root[data-theme="dark"] .badge{border-color:#b8923a;color:#e8cf85}
+:root[data-theme="dark"] .close-x{background:#1a1608;color:#e8cf85}
+:root[data-theme="dark"] .notes-box{background:#120f07;border:1px solid #2e2512}
+:root[data-theme="dark"] .note-input{background:#0d0d0d;border-color:#3a2f14;color:var(--ink)}
+:root[data-theme="dark"] .note-add-btn,:root[data-theme="dark"] .modal-nav .nav-close{background:var(--gold);color:#000;border-color:#b8923a}
+:root[data-theme="dark"] .modal-nav button{border-color:#3a2f14;color:#e8cf85}
+:root[data-theme="dark"] .modal-nav .nav-close{color:#000}
+:root[data-theme="dark"] .now-row td{background:#17130a}
+:root[data-theme="dark"] .new-row td{border-inline-start-color:#e8cf85}
+:root[data-theme="dark"] .note-del-btn{color:#e58b84}
+@media print{:root[data-theme="dark"] .modal-card,:root[data-theme="dark"] .modal-card *{background:#fff!important;color:#000!important;-webkit-text-fill-color:#000!important}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important}}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <div class="wrap">
+    <div class="brand-row">
+      <div class="brand">
+        <h1>⚖️ الدليل القانوني التفاعلي الشامل</h1>
+        <p>وفقاً للتشريعات المصرية وقانون الإجراءات الجنائية 174 لسنة 2025</p>
+      </div>
+      <button type="button" id="themeBtn" class="icon-btn" onclick="toggleTheme()" aria-label="تبديل الوضع الليلي">☾</button>
+    </div>
+    <div class="banner"><img src="data:image/webp;base64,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" alt="شعار المحامي أحمد حسام" width="900" height="324"></div>
+  </div>
+</header>
+<div class="stick">
+  <div class="wrap">
+    <input id="q" type="search" placeholder="ابحث برقم المادة أو بكلمة: 306، خلع، شيك…" autocomplete="off" aria-label="بحث">
+    <nav class="tabs" id="tabs">
+      <button type="button" class="tab-btn active" data-tab="tab1" onclick="openTab('tab1')">السب والقذف</button>
+      <button type="button" class="tab-btn" data-tab="tab2" onclick="openTab('tab2')">الآداب والحياء</button>
+      <button type="button" class="tab-btn" data-tab="tab3" onclick="openTab('tab3')">الصلح والتنازل</button>
+      <button type="button" class="tab-btn" data-tab="tab4" onclick="openTab('tab4')">الأسرة والطلاق</button>
+      <button type="button" class="tab-btn" data-tab="fav" onclick="openTab('fav')">⭐ المفضلة</button>
+    </nav>
+  </div>
+</div>
+
+<main>
+<div class="note-line" id="lawNote">ملاحظة: الساري حالياً قانون الإجراءات الجنائية 150 لسنة 1950، ويبدأ العمل بالقانون 174 لسنة 2025 في 1 أكتوبر 2027 (القانون 160 لسنة 2026). أرقام مواد الإجراءات في هذا الدليل هي أرقام القانون الجديد، والبطاقات المتأثرة تعرض أولاً الحكم الساري حالياً ثم الجديد.</div>
+<!-- TAB 1 -->
+  <div id="tab1" class="tab-panel active">
+    <div class="grid-row">
+      <div class="section-box">
+        <div class="section-header">1. ضد الأفراد</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('sab_alani')">
+            <span class="crime-name">السب العلني</span>
+            <span class="crime-art">م 306 عقوبات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('qazf_alani')">
+            <span class="crime-name">القذف العلني</span>
+            <span class="crime-art">م 302 و 303</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('sab_ghair_alani')">
+            <span class="crime-name">السب غير العلني</span>
+            <span class="crime-art">م 308 مكرر</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('taan_aarad')">
+            <span class="crime-name">الطعن في الأعراض</span>
+            <span class="crime-art">م 308 عقوبات</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-header">2. الموظف والهيئات</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('ihanat_mowazaf')">
+            <span class="crime-name">إهانة موظف عام</span>
+            <span class="crime-art">م 133 عقوبات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('sab_mowazaf')">
+            <span class="crime-name">سب أو قذف موظف</span>
+            <span class="crime-art">م 185 عقوبات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('taadi_darb')">
+            <span class="crime-name">التعدي والضرب</span>
+            <span class="crime-art">م 136 و 137</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('ihanat_haiat')">
+            <span class="crime-name">إهانة الهيئات</span>
+            <span class="crime-art">م 184 عقوبات</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-row">
+      <div class="section-box">
+        <div class="section-header">3. صور ومشددات</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('electronic')">
+            <span class="crime-name">الجرائم الإلكترونية</span>
+            <span class="crime-art">ق 175 لسنة 2018</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('nashr_sohof')">
+            <span class="crime-name">النشر في الصحف</span>
+            <span class="crime-art">م 171 عقوبات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('fel_fadeh')">
+            <span class="crime-name">خدش الحياء بالقول</span>
+            <span class="crime-art">م 278 عقوبات</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-header">4. الضوابط الإجرائية</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('haq_tanazol')">
+            <span class="crime-name">حق الشكوى والتنازل</span>
+            <span class="crime-art">م 3 و 12 إجراءات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('tahqiq_fawri')">
+            <span class="crime-name">التحقيق الفوري</span>
+            <span class="crime-art">م 27 إجراءات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('taadod_awsaf')">
+            <span class="crime-name">تعدد الأوصاف</span>
+            <span class="crime-art">م 32 عقوبات</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 2 -->
+  <div id="tab2" class="tab-panel">
+    <div class="grid-row">
+      <div class="section-box">
+        <div class="section-header">1. الخيانة الزوجية</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('zena_zawga')">
+            <span class="crime-name">خيانة الزوجة وشريكها</span>
+            <span class="crime-art">م 274 و 275</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('zena_zawg_inside')">
+            <span class="crime-name">خيانة الزوج بالمنزل</span>
+            <span class="crime-art">م 277 عقوبات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('zena_zawg_outside')">
+            <span class="crime-name">خيانة الزوج خارج المنزل</span>
+            <span class="crime-art">م 274 و 277</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-header">2. المساس بالحياء والعرض</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('fadeh_ghair_alani')">
+            <span class="crime-name">الإخلال بالحياء غير العلني</span>
+            <span class="crime-art">م 279 عقوبات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('hatk_ard')">
+            <span class="crime-name">الاعتداء على العرض</span>
+            <span class="crime-art">م 268 و 269</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('taharush')">
+            <span class="crime-name">التحرش الجنسي</span>
+            <span class="crime-art">م 306 مكرراً أ و ب</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-row">
+      <div class="section-box">
+        <div class="section-header">3. قيد الشكوى وموانعها</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('qaid_shakwa_zena')">
+            <span class="crime-name">مدة الـ 90 يوماً والتوكيل</span>
+            <span class="crime-art">م 3 إجراءات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('mawane_zena')">
+            <span class="crime-name">سقوط الحق والوقوع بالخارج</span>
+            <span class="crime-art">م 273 وم 3</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-header">4. الإثبات والتنازل</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('adilat_sharik')">
+            <span class="crime-name">أدلة الإثبات الحصرية</span>
+            <span class="crime-art">م 276 عقوبات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('tanazol_waqf_zena')">
+            <span class="crime-name">التنازل ووقف التنفيذ</span>
+            <span class="crime-art">م 12 وم 274</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 3 -->
+  <div id="tab3" class="tab-panel">
+    <div class="grid-row">
+      <div class="section-box">
+        <div class="section-header">1. جرائم الصلح (أفراد)</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('solh_qatl_darb')">
+            <span class="crime-name">القتل الخطأ والضرب</span>
+            <span class="crime-art">م 238 - 244</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('solh_nasb_itlaf')">
+            <span class="crime-name">النصب والتبديد والإتلاف</span>
+            <span class="crime-art">م 336 - 373</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('solh_sheek_shakwa')">
+            <span class="crime-name">الشيك وجرائم الشكوى</span>
+            <span class="crime-art">م 534 وم 12</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-header">2. التصالح مع الدولة</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('tasaloh_mal_aam')">
+            <span class="crime-name">جرائم المال العام</span>
+            <span class="crime-art">م 23 إجراءات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('tasaloh_mokhalfat')">
+            <span class="crime-name">المخالفات والجنح البسيطة</span>
+            <span class="crime-art">م 20 إجراءات</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-row">
+      <div class="section-box">
+        <div class="section-header">3. جنايات وجرائم مستثناة</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('jenayat_takhfif')">
+            <span class="crime-name">جنايات يُخفف حكمها</span>
+            <span class="crime-art">م 22 إجراءات</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('no_solh_mutlaq')">
+            <span class="crime-name">جرائم لا صلح فيها مطلقاً</span>
+            <span class="crime-art">نظام عام</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-header">4. الفروق الإجرائية</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('farq_solh_tasaloh')">
+            <span class="crime-name">الصلح والتصالح والتنازل</span>
+            <span class="crime-art">قواعد عامة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- TAB 4 -->
+  <div id="tab4" class="tab-panel">
+    <div class="grid-row">
+      <div class="section-box">
+        <div class="section-header">1. حالات الطلاق بالإرادة</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('talaq_ghiabi')">
+            <span class="crime-name">الطلاق الغيابي</span>
+            <span class="crime-art">حالة 1</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('talaq_ibra_khol')">
+            <span class="crime-name">الطلاق على الإبراء والخلع</span>
+            <span class="crime-art">حالة 3 و 4</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('talaq_qabl_dokhol')">
+            <span class="crime-name">الطلاق قبل الدخول</span>
+            <span class="crime-art">حالة 6</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-header">2. التطليق القضائي والوفاة</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('tatliq_darar_sheqaq')">
+            <span class="crime-name">التطليق للضرر والشقاق</span>
+            <span class="crime-art">حالة 2 و 5</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('tatliq_aib_faskh')">
+            <span class="crime-name">التطليق للعيب وفسخ العقد</span>
+            <span class="crime-art">حالة 7 و 8</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('wafat_zawg')">
+            <span class="crime-name">وفاة الزوج</span>
+            <span class="crime-art">حالة 9</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="grid-row">
+      <div class="section-box">
+        <div class="section-header">3. حقوق الصغار</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('nafaqat_sighar')">
+            <span class="crime-name">نفقة الصغار والابن والبنت</span>
+            <span class="crime-art">لا تسقط بالخلع</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('maskan_hadana_ogoor')">
+            <span class="crime-name">مسكن الحضانة والأجور</span>
+            <span class="crime-art">حضانة / رضاعة</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="section-box">
+        <div class="section-header">4. القواعد الذهبية</div>
+        <div class="items-list">
+          <div class="crime-btn" onclick="openCard('qawaed_zahabia_osra')">
+            <span class="crime-name">الجمع بين الأجور وسن الحضانة</span>
+            <span class="crime-art">قواعد حاسمة</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('compare_divorce')">
+            <span class="crime-name">مقارنة حالات الطلاق والتطليق</span>
+            <span class="crime-art">جدول مجمّع</span>
+          </div>
+          <div class="crime-btn" onclick="openCard('idafat_mohima_osra')">
+            <span class="crime-name">الولاية والرؤية والقائمة</span>
+            <span class="crime-art">إضافات هامة</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <div id="results" class="tab-panel single">
+    <div class="note-line" id="resCount"></div>
+    <div class="list-card" id="resList"></div>
+  </div>
+
+  <div id="fav" class="tab-panel single">
+    <div><button type="button" class="pill" onclick="copyNotes()">نسخ كل ملاحظاتي</button></div>
+    <div class="list-card" id="favList"></div>
+  </div>
+</main>
+
+<div class="contact">
+  <div class="wrap">
+    <div class="who"><b>المحامي أحمد حسام</b>01094011592</div>
+    <a class="wa" href="https://wa.me/201094011592" target="_blank" rel="noopener">واتساب</a>
+    <a class="call" href="tel:01094011592">اتصال</a>
+  </div>
+</div>
+
+<div class="modal-overlay" id="modalOverlay" onclick="if(event.target===this)closeCard()" role="dialog" aria-modal="true" aria-labelledby="modalTitle">
+  <div class="modal-card">
+    <div class="modal-top">
+      <button type="button" class="close-x" onclick="closeCard()" aria-label="إغلاق">✕</button>
+      <div class="ttl">
+        <h2 id="modalTitle">العنوان</h2>
+        <div class="meta"><span class="badge" id="modalArt"></span><span id="modalPos"></span></div>
+      </div>
+      <button type="button" class="fav-btn" id="favBtn" onclick="toggleFav()" aria-label="إضافة للمفضلة">☆</button>
+    </div>
+    <div class="modal-scroll" id="modalScroll">
+      <table class="detail-table" id="modalTableBody"></table>
+      <div class="actions">
+        <button type="button" class="pill" onclick="copyCard()">نسخ للواتساب</button>
+        <button type="button" class="pill" onclick="window.print()">طباعة / PDF</button>
+      </div>
+      <div class="notes-box">
+        <div class="notes-title">📝 ملاحظاتك الشخصية على هذا البند</div>
+        <div class="note-input-row">
+          <input type="text" id="noteInput" class="note-input" placeholder="اكتب ملاحظة للمذاكرة…">
+          <button type="button" class="note-add-btn" onclick="addNote()">حفظ</button>
+        </div>
+        <ul class="notes-list" id="notesList"></ul>
+      </div>
+    </div>
+    <div class="modal-nav">
+      <button type="button" id="prevBtn" onclick="step(-1)">→ السابق</button>
+      <button type="button" class="nav-close" onclick="closeCard()">إغلاق</button>
+      <button type="button" id="nextBtn" onclick="step(1)">التالي ←</button>
+    </div>
+  </div>
+</div>
+<div id="toast" role="status"></div>
+
+<script>
+var legalData = {
+    sab_alani: {
+      title: "السب العلني ضد الأفراد",
+      rows: [
+        ["السند القانوني", "المادة 306 من قانون العقوبات المصري."],
+        ["الركن المادي", "خدش شرف شخص واعتباره بأي لفظ أو إشارة شائنة دون إسناد واقعة محددة، بشرط توافر العلانية (م 171)."],
+        ["الركن المعنوي", "قصد جنائي عام: علم الجاني بمعنى الألفاظ الخادشة واتجاه إرادته لإذاعتها علناً."],
+        ["العقوبة المقررة", "الغرامة من 2,000 إلى 10,000 جنيه فقط، دون حبس (م 306 بعد القانونين 95 لسنة 1996 و147 لسنة 2006؛ الأخير ألغى الحبس وضاعف الغرامة)."],
+        ["تحريك الدعوى", "تتوقف على شكوى المجني عليه خلال 90 يوماً من علمه بالجريمة ومرتكبها (م 3 إجراءات)، وتنقضي بالتنازل (م 12)."]
+      ]
+    },
+    qazf_alani: {
+      title: "القذف العلني ضد الأفراد",
+      rows: [
+        ["السند القانوني", "المادتان 302 و 303 من قانون العقوبات المصري."],
+        ["الركن المادي", "إسناد واقعة محددة علناً للغير لو كانت صادقة لأوجبت عقابه قانوناً أو احتقاره عند أهل وطنه."],
+        ["الركن المعنوي", "قصد جنائي عام: العلم بأن الواقعة المسندة شائنة، وإرادة نشرها علناً (لا يُقبل إثبات صحتها ضد الأفراد)."],
+        ["العقوبة المقررة", "الغرامة من 5,000 إلى 15,000 جنيه فقط، دون حبس. وإذا وقع القذف على موظف عام أو ذي صفة نيابية عامة أو مكلف بخدمة عامة بسبب أداء الوظيفة: الغرامة من 10,000 إلى 20,000 جنيه (م 303 بعد القانونين 95 لسنة 1996 و147 لسنة 2006؛ الأخير ألغى الحبس وضاعف الغرامة)."],
+        ["تحريك الدعوى", "تُحرك بشكوى من المجني عليه خلال 90 يوماً، ويجوز الصلح والتنازل فيها في أي مرحلة."]
+      ]
+    },
+    sab_ghair_alani: {
+      title: "السب غير العلني (الهاتف والمراسلات)",
+      rows: [
+        ["السند القانوني", "المادة 308 مكرراً من قانون العقوبات."],
+        ["الركن المادي", "توجيه ألفاظ سب أو قذف بطريق التليفون أو في مواجهة المجني عليه بمفرده دون علانية."],
+        ["العقوبة المقررة", "يُعاقب القاذف بطريق التليفون بعقوبات م 303، والساب بعقوبة م 306، وبعقوبة م 308 إذا تضمن طعناً في الأعراض."],
+        ["تحريك الدعوى", "تتطلب شكوى من المجني عليه خلال 90 يوماً، وتنقضي بالتنازل."]
+      ]
+    },
+    taan_aarad: {
+      title: "الطعن في الأعراض وخدش سمعة العائلات",
+      rows: [
+        ["السند القانوني", "المادة 308 من قانون العقوبات."],
+        ["الركن المادي", "تضمن القذف أو السب العلني طعناً في عرض الأفراد أو خدشاً لسمعة العائلات بأي وسيلة علانية."],
+        ["العقوبة المقررة", "الحبس والغرامة معاً في الحدود المبينة في المواد 179 و181 و182 و303 و306 و307، وفي حالة النشر في جريدة أو مطبوع لا تقل الغرامة عن نصف الحد الأقصى ولا يقل الحبس عن 6 أشهر (م 308 بعد القانون 95 لسنة 1996)."],
+        ["تحريك الدعوى", "تتطلب شكوى المجني عليه خلال 90 يوماً، ويجوز التنازل عنها."]
+      ]
+    },
+    ihanat_mowazaf: {
+      title: "إهانة موظف عام أثناء أو بسبب الوظيفة",
+      rows: [
+        ["السند القانوني", "المادة 133 من قانون العقوبات."],
+        ["الركن المادي", "إهانة بالإشارة أو القول أو التهديد لموظف عام أو رجل ضبط أثناء تأدية وظيفته أو بسببها."],
+        ["العقوبة المقررة", "الحبس مدة لا تزيد على 6 أشهر أو غرامة لا تتجاوز 200 جنيه (وتُشدد إذا وقعت على محكمة)."],
+        ["تحريك الدعوى", "تُحركها النيابة العامة مباشرة دون حاجة لشكوى."]
+      ]
+    },
+    sab_mowazaf: {
+      title: "سب أو قذف موظف عام",
+      rows: [
+        ["السند القانوني", "المادتان 185 و 303/2 من قانون العقوبات."],
+        ["الركن المادي", "سب أو قذف موظف عام بسبب أداء الوظيفة (يُباح النقد بحسن نية فقط إذا أثبت الجاني حقيقة كل فعل)."],
+        ["العقوبة المقررة", "السب (م 185): الغرامة من 10,000 إلى 20,000 جنيه فقط.<br>القذف (م 303/2): الغرامة من 10,000 إلى 20,000 جنيه فقط.<br>(بعد القانونين 95 لسنة 1996 و147 لسنة 2006 اللذين ألغيا الحبس وضاعفا الغرامة)."],
+        ["تحريك الدعوى", "يجوز اتخاذ إجراءات التحقيق دون حاجة لشكوى إذا كان المجني عليه موظفاً عاماً أو ذا صفة نيابية أو مكلفاً بخدمة عامة وكانت الجريمة بسبب الوظيفة (م 11/2 إجراءات جديد)."]
+      ]
+    },
+    taadi_darb: {
+      title: "التعدي والضرب على موظف عام",
+      rows: [
+        ["السند القانوني", "المادتان 136 و 137 من قانون العقوبات."],
+        ["الركن المادي", "التعدي على موظف عام أو مقاومته بالقوة أو العنف أثناء تأدية وظيفته أو بسببها."],
+        ["العقوبة المقررة", "الحبس مدة لا تزيد على 6 أشهر أو غرامة (م 136)، وتصل للحبس سنتين إذا نشأ جرح أو ضرب (م 137)."],
+        ["تحريك الدعوى", "تُباشرها النيابة العامة مباشرة دون قيد الشكوى."]
+      ]
+    },
+    ihanat_haiat: {
+      title: "إهانة الهيئات النظامية والمحاكم",
+      rows: [
+        ["السند القانوني", "المادة 184 من قانون العقوبات."],
+        ["الركن المادي", "إهانة أو سب مجلس النواب أو الجيش أو المحاكم أو السلطات العامة بإحدى طرق العلانية."],
+        ["العقوبة المقررة", "الحبس والغرامة من 5,000 إلى 10,000 جنيه أو إحدى هاتين العقوبتين."],
+        ["تحريك الدعوى", "لا تُرفع الدعوى ولا يُتخذ أي إجراء تحقيق إلا بطلب كتابي من الهيئة أو رئيس المصلحة المجني عليها (م 10 إجراءات)."]
+      ]
+    },
+    electronic: {
+      title: "الجرائم الإلكترونية (السوشيال ميديا)",
+      rows: [
+        ["السند القانوني", "قانون تقنية المعلومات رقم 175 لسنة 2018 (م 25 و 26)."],
+        ["الركن المادي", "التعدي على حرمة الحياة الخاصة أو إرسال رسائل بكثافة أو ربط بيانات بمحتوى مسيء عبر حساب إلكتروني."],
+        ["العقوبة المقررة", "الحبس لا يقل عن 6 أشهر وغرامة من 50,000 إلى 100,000 جنيه (م 25)، وفي م 26 (معالجة معطيات شخصية لربطها بمحتوى مناف للآداب): الحبس من سنتين إلى 5 سنوات وغرامة من 100,000 إلى 300,000 جنيه أو إحداهما."],
+        ["تحريك الدعوى", "شكوى لمباحث الإنترنت خلال 3 أشهر من العلم."]
+      ]
+    },
+    nashr_sohof: {
+      title: "النشر في الصحف ووسائل الإعلام",
+      rows: [
+        ["السند القانوني", "المواد 171 و303 و306 و307 عقوبات."],
+        ["الأثر القانوني", "إذا تضمن السب أو القذف المرتكب بإحدى طرق العلانية (م 171) طعناً في الأعراض أو خدشاً لسمعة العائلات: الحبس والغرامة معاً، ولا تقل الغرامة عند النشر في جريدة أو مطبوع عن نصف الحد الأقصى ولا يقل الحبس عن 6 أشهر (م 308)."],
+        ["مضاعفة الغرامة عند النشر", "م 307: إذا ارتُكبت الجرائم المنصوص عليها في المواد من 181 إلى 185 و303 و306 بطريق النشر في إحدى الجرائد أو المطبوعات رُفعت الحدود الدنيا والقصوى للغرامة إلى ضعفيها."],
+        ["حظر النشر", "م 193: الحبس مدة لا تزيد على 6 أشهر وغرامة من 5,000 إلى 10,000 جنيه أو إحداهما لمن نشر أخباراً عن تحقيق جنائي قررت سلطة التحقيق إجراءه في غيبة الخصوم أو حظرت إذاعته، أو عن التحقيقات والمرافعات في دعاوى الطلاق أو التفريق أو الزنا.<br>م 189/1: الحبس مدة لا تجاوز سنة وغرامة من 5,000 إلى 10,000 جنيه أو إحداهما لمن نشر ما جرى في الجلسات السرية."]
+      ]
+    },
+    fel_fadeh: {
+      title: "خدش الحياء العام بالقول أو الإشارة",
+      rows: [
+        ["السند القانوني", "المادة 278 من قانون العقوبات."],
+        ["الركن المادي", "الإتيان علناً بفعل أو قول أو إشارة مخلّة بالحياء العام تخدش حياء العين أو الأذن."],
+        ["العقوبة المقررة", "الحبس مدة لا تقل عن 6 أشهر وغرامة من 3,000 إلى 5,000 جنيه، أو إحدى هاتين العقوبتين (م 278)."],
+        ["تحريك الدعوى", "تُحركها النيابة العامة مباشرة دون حاجة لشكوى."]
+      ]
+    },
+    haq_tanazol: {
+      title: "قيد الشكوى والحق في التنازل",
+      rows: [
+        ["السند القانوني", "المادتان 3 و12 من قانون الإجراءات الجنائية (174 لسنة 2025)."],
+        ["القاعدة", "لا تُقبل الشكوى بعد 90 يوماً من يوم علم المجني عليه بالجريمة وبمرتكبها (م 3). ويجوز التنازل عنها في أي حالة تكون عليها الدعوى ولو بعد صيرورة الحكم باتاً (م 12)."],
+        ["قواعد التنازل (م 12)", "• مع تعدد المجني عليهم لا يصح التنازل إلا ممن قدموا الشكوى جميعاً.<br>• التنازل عن أحد المتهمين تنازل للباقين.<br>• بموت الشاكي لا ينتقل حق التنازل لورثته، إلا في الزنا فيجوز لأي من أولاد الزوج الشاكي من الزوج المشكو منه التنازل.<br>• ويجوز التنازل أيضاً للمجني عليه الموظف العام أو ذي الصفة النيابية أو المكلف بخدمة عامة في م 185 و303 و306 و307 و308 إذا كانت الجريمة بسبب الوظيفة."]
+      ]
+    },
+    tahqiq_fawri: {
+      title: "التحقيق الفوري وجمع الاستدلالات",
+      rows: [
+        ["السند القانوني", "المادة 27 من قانون الإجراءات الجنائية 174 لسنة 2025."],
+        ["القاعدة", "يتلقى مأمورو الضبط القضائي البلاغات والشكاوى ويرسلونها فوراً إلى النيابة العامة، ويثبتون إجراءاتهم في محاضر موقّعة منهم يبين بها وقت الإجراء ومكانه، ويثبتون الرقم القومي للمتهم فور تحديد هويته."]
+      ]
+    },
+    taadod_awsaf: {
+      title: "تعدد الأوصاف الجنائية (الارتباط)",
+      rows: [
+        ["السند القانوني", "المادة 32 من قانون العقوبات."],
+        ["القاعدة", "إذا شكّل الفعل الواحد عدة جرائم أو ارتبطت ببعضها ارتباطاً لا يقبل التجزئة، يُحكم بعقوبة الجريمة الأشد فقط."]
+      ]
+    },
+    zena_zawga: {
+      title: "جريمة الخيانة الزوجية للزوجة وشريكها",
+      rows: [
+        ["السند القانوني", "المادتان 274 و 275 من قانون العقوبات."],
+        ["شرط المكان", "تقع الجريمة في أي مكان (سواء داخل أو خارج منزل الزوجية)."],
+        ["صاحب الحق في الشكوى", "الزوج فقط (أو وكيله الخاص). ويُحاكم الشريك تبعاً لشكوى الزوج ضد زوجته (تمتد الشكوى والتنازل للشريك تلقائياً)."],
+        ["العقوبة الجنائية", "الحبس مدة لا تزيد على سنتين للزوجة، ونفس العقوبة لشريكها (م 275)."]
+      ]
+    },
+    zena_zawg_inside: {
+      title: "خيانة الزوج داخل منزل الزوجية",
+      rows: [
+        ["السند القانوني", "المادة 277 من قانون العقوبات."],
+        ["شرط المكان", "داخل منزل الزوجية فقط (ويشمل الشقة المفروشة أو الفندق المُعد للإقامة المؤقتة)."],
+        ["صاحب الحق في الشكوى", "الزوجة فقط (أو وكيلها الخاص)."],
+        ["العقوبة الجنائية", "الحبس مدة لا تزيد على 6 أشهر."]
+      ]
+    },
+    zena_zawg_outside: {
+      title: "خيانة الزوج خارج منزل الزوجية",
+      rows: [
+        ["السند القانوني", "المادتان 274 و 277 من قانون العقوبات."],
+        ["شرط المكان", "خارج منزل الزوجية أو في مسكن امرأة غير متزوجة."],
+        ["الموقف القانوني", "لا تقوم الجريمة جنائياً إلا إذا كانت المرأة الأخرى متزوجة وقدّم زوجها شكوى."],
+        ["الأثر الشرعي والمدني", "لا عقوبة جنائية، ولكن يحق للزوجة طلب التطليق للضرر والتعويض."]
+      ]
+    },
+    fadeh_ghair_alani: {
+      title: "الإخلال بالحياء غير العلني",
+      rows: [
+        ["السند القانوني", "المادة 279 من قانون العقوبات."],
+        ["الركن المادي", "ارتكاب أمر مخل بالحياء مع امرأة ولو في غير علانية وبغير رضاها (دون مساس بالعورات)."],
+        ["صاحب الحق في الشكوى", "المرأة المجني عليها، أو زوجها (للمتزوجة)، أو وليها (لغير المتزوجة)."],
+        ["العقوبة الجنائية", "الحبس مدة لا تزيد على سنة أو غرامة."]
+      ]
+    },
+    hatk_ard: {
+      title: "جريمة الاعتداء على العرض",
+      rows: [
+        ["السند القانوني", "المادتان 268 و 269 من قانون العقوبات."],
+        ["الركن المادي", "استطالة الفعل إلى مواطن العفة في الجسم (بغض النظر عن المكان أو الرضا بالنسبة للقُصّر)."],
+        ["تحريك الدعوى", "جناية تحركها النيابة العامة فوراً (لا تتوقف على شكوى)."],
+        ["العقوبة الجنائية", "السجن المشدد (من 3 إلى 15 سنة حسب الظروف المشددة)."]
+      ]
+    },
+    taharush: {
+      title: "التحرش الجنسي (التعرض للغير بإيحاءات جنسية)",
+      rows: [
+        ["السند القانوني", "المادتان 306 مكرراً (أ) و306 مكرراً (ب) من قانون العقوبات (بعد القانون 141 لسنة 2021)."],
+        ["الركن المادي", "التعرض للغير في مكان عام أو خاص أو مطروق بإتيان أمور أو إيحاءات أو تلميحات جنسية أو إباحية، بالإشارة أو القول أو الفعل، بأي وسيلة، بما فيها وسائل الاتصال السلكية واللاسلكية والإلكترونية."],
+        ["العقوبة الأساسية (م 306 مكرراً أ)", "الحبس مدة لا تقل عن سنتين ولا تجاوز 4 سنوات وغرامة من 100,000 إلى 200,000 جنيه أو بإحدى هاتين العقوبتين."],
+        ["الملاحقة والتتبع", "إذا تكرر الفعل من خلال الملاحقة والتتبع: الحبس مدة لا تقل عن 3 سنوات ولا تجاوز 5 سنوات وغرامة من 200,000 إلى 300,000 جنيه أو بإحدى هاتين العقوبتين."],
+        ["العود", "تضاعف عقوبتا الحبس والغرامة في حديهما الأدنى والأقصى."],
+        ["بقصد منفعة جنسية (م 306 مكرراً ب)", "إذا ارتُكبت الجريمة بقصد حصول الجاني على منفعة ذات طبيعة جنسية: السجن مدة لا تقل عن 5 سنوات."],
+        ["الظروف المشددة", "السجن مدة لا تقل عن 7 سنوات إذا كان الجاني من المذكورين في الفقرة الثانية من م 267، أو له سلطة وظيفية أو أسرية أو دراسية على المجني عليه، أو مارس عليه ضغطاً تسمح به الظروف، أو ارتُكبت الجريمة من شخصين فأكثر، أو كان أحدهم يحمل سلاحاً."]
+      ]
+    },
+    qaid_shakwa_zena: {
+      title: "ضوابط قيد الشكوى في جرائم الخيانة الزوجية",
+      rows: [
+        ["السند القانوني", "المادة 3 من قانون الإجراءات الجنائية الجديد 174 لسنة 2025."],
+        ["مدة الـ 90 يوماً", "تبدأ من يوم العلم اليقيني بالجريمة ومرتكبها معاً؛ وفي الأفعال المتتابعة تبدأ من العلم بأول واقعة مع نفس الشريك ولا تتجدد."],
+        ["شروط التوكيل الخاص", "يجب أن يصدر التوكيل بالشكوى أو التنازل بعد وقوع الجريمة وأن يحدد الواقعة والمشكو في حقه بدقة."]
+      ]
+    },
+    mawane_zena: {
+      title: "موانع قبول الشكوى والوقوع بالخارج",
+      rows: [
+        ["سقوط حق الزوج (م 273)", "لا تُقبل شكوى الزوج ضد زوجته إذا ثبت أنه سبق له ارتكاب الخيانة الزوجية في منزل الزوجية."],
+        ["الوقوع بالخارج (م 3 عقوبات)", "يُعاقب الزوج المصري إذا ارتكب الواقعة في دولة تجرمها (شرط التجريم المزدوج) وعاد لمصر، وتحركها النيابة حصراً."]
+      ]
+    },
+    adilat_sharik: {
+      title: "أدلة الإثبات الحصرية ضد الشريك",
+      rows: [
+        ["السند القانوني", "المادة 276 من قانون العقوبات."],
+        ["القاعدة", "لا يُقبل إثبات الواقعة ضد الشريك (الرجل) إلا بـ 4 أدلة حصرية (بينما تثبت ضد الزوجة بكافة طرق الإثبات):"],
+        ["الدليل 1 و 2", "1- القبض عليه حين تلبسه بالفعل.<br>2- اعترافه أمام القضاء أو النيابة."],
+        ["الدليل 3 و 4", "3- وجود مكاتيب أو أوراق أخرى مكتوبة منه (تشمل الرسائل والمحادثات الإلكترونية).<br>4- وجوده في منزل مسلم في المكان المخصص للنساء."]
+      ]
+    },
+    tanazol_waqf_zena: {
+      title: "التنازل ووقف التنفيذ واستقلال الحق الشرعي",
+      rows: [
+        ["التنازل عن الشكوى", "ينهي الدعوى الجنائية (إرادة منفردة) ويجوز في أي حالة تكون عليها الدعوى ولو بعد صيرورة الحكم باتاً، ويُعد التنازل بالنسبة لأحد المتهمين تنازلاً للباقين فيستفيد منه الشريك، ولا يجوز التنازل بعد وفاة الشاكي إلا لأولاده في دعوى الزنا (م 12 إجراءات)."],
+        ["وقف التنفيذ بعد الحكم", "للزوج/الزوجة حق وقف تنفيذ العقوبة في أي وقت ولو بعد صيرورة الحكم باتاً بشرط استمرار الزوجية (م 274)."],
+        ["استقلال الحق الشرعي", "سقوط الدعوى الجنائية بالتنازل أو فوات الـ 90 يوماً لا يُسقط حق الزوجة في طلب التطليق للضرر."]
+      ]
+    },
+    solh_qatl_darb: {
+      title: "الصلح في القتل الخطأ والضرب البسيط",
+      rows: [
+        ["المادة القانونية", "القتل الخطأ والإصابة الخطأ (م 238 و 244 عقوبات) / الضرب والجرح العمدي البسيط (م 241 و 242 عقوبات)."],
+        ["نوع الإجراء", "صلح مع المجني عليه أو ورثته أو وكيلهم الخاص (م 21 إجراءات جديد، وم 18 مكرراً (أ) في الساري). ويترتب عليه انقضاء الدعوى ولو رُفعت بالادعاء المباشر، ووقف التنفيذ إذا تم قبل التنفيذ أو أثناءه، ولا أثر له على حقوق المضرور."],
+        ["توقيت القبول", "يُقبل في أي مرحلة ولو بعد صيرورة الحكم باتاً (يؤدي لانقضاء الدعوى أو وقف التنفيذ)."]
+      ]
+    },
+    solh_nasb_itlaf: {
+      title: "الصلح في النصب والتبديد والإتلاف",
+      rows: [
+        ["المادة القانونية", "النصب وخيانة الأمانة والتبديد (م 336 و 341 عقوبات) / الإتلاف والحريق بإهمال وانتهاك الملك (م 354 إلى 373 عقوبات)."],
+        ["نوع الإجراء", "صلح مع المجني عليه أو ورثته أو وكيلهم الخاص (م 21 إجراءات جديد، وم 18 مكرراً (أ) في الساري)."],
+        ["توقيت القبول", "يُقبل في أي مرحلة ولو بعد الحكم البات."]
+      ]
+    },
+    solh_sheek_shakwa: {
+      title: "الصلح في الشيك وجرائم الشكوى",
+      rows: [
+        ["إصدار شيك بدون رصيد", "م 534 قانون التجارة: صلح أو وفاء بالقيمة في أي مرحلة ولو بعد الحكم البات."],
+        ["جرائم الشكوى", "السب العلني والخيانة الزوجية وسرقة الأقارب (م 3 و12 إجراءات وم 312 عقوبات): تنازل عن الشكوى بإرادة منفردة في أي حالة تكون عليها الدعوى."]
+      ]
+    },
+    tasaloh_mal_aam: {
+      title: "التصالح مع الدولة في جرائم المال العام",
+      rows: [
+        ["الجرائم المشمولة", "جرائم المال العام (الاختلاس والاستيلاء والتربح)."],
+        ["المادة القانونية", "المادة 23 من قانون الإجراءات الجنائية 174 لسنة 2025."],
+        ["نوع الإجراء والتوقيت", "تسوية بمعرفة لجنة خبراء يصدر بتشكيلها قرار من رئيس مجلس الوزراء، ويُحرر محضر يُعرض على مجلس الوزراء لاعتماده ولا ينفذ إلا به، ولمحضر التصالح قوة السند التنفيذي. يترتب عليه انقضاء الدعوى بجميع أوصافها ووقف تنفيذ العقوبات إذا تم قبل صيرورة الحكم باتاً؛ وبعد الحكم البات للمحبوس طلب لوقف التنفيذ عن طريق النائب العام تنظره محكمة النقض. ويمتد أثره لجميع المتهمين دون المساس بمسئوليتهم التأديبية."]
+      ]
+    },
+    tasaloh_mokhalfat: {
+      title: "التصالح في المخالفات والجنح البسيطة",
+      rows: [
+        ["الجرائم المشمولة", "المخالفات والجنح التي لا يُعاقب عليها وجوباً بغير الغرامة، أو التي يُعاقب عليها جوازياً بالحبس الذي لا يزيد حده الأقصى على 6 أشهر."],
+        ["المادة القانونية", "المادة 20 من قانون الإجراءات الجنائية."],
+        ["نوع الإجراء والتوقيت", "تصالح مع الدولة: دفع ثلث الحد الأقصى للغرامة قبل رفع الدعوى، أو ثلثي الحد الأقصى (أو الحد الأدنى أيهما أكثر) بعد رفعها وقبل صدور حكم في الموضوع، وتنقضي الدعوى بدفع المبلغ."]
+      ]
+    },
+    jenayat_takhfif: {
+      title: "جنايات يُخفف فيها الحكم بالصلح فقط",
+      rows: [
+        ["السند القانوني", "المادة 22 إجراءات جنائية والمادة 17 عقوبات."],
+        ["الجنايات المشمولة", "1- القتل العمد مع سبق الإصرار أو الترصد (م 230).<br>2- القتل العمد بالسم (م 233).<br>3- القتل العمد البسيط أو المقترن بجناية (م 234 الفقرتان الأولى والثانية).<br>4- الاشتراك في قتل عمد (م 235) والضرب المفضي إلى موت (م 236 الفقرة الأولى)."],
+        ["الأثر القانوني", "يجوز لورثة المجني عليه أو وكيلهم الخاص إثبات الصلح في أي حالة للدعوى إلى أن يصدر حكم بات، ويترتب عليه تخفيف العقوبة وفق م 17 عقوبات (لا ينهي الدعوى)، مع عدم الإخلال بحق رئيس الجمهورية في العفو أو التخفيف."]
+      ]
+    },
+    no_solh_mutlaq: {
+      title: "جرائم لا يجوز فيها الصلح مطلقاً (نظام عام)",
+      rows: [
+        ["القائمة الحصرية", "1- السرقة العادية والمشددة (عدا سرقة الأقارب م 312).<br>2- البلطجة واستعراض القوة (م 375 مكرراً).<br>3- التزوير في المحررات والرشوة.<br>4- العاهة المستديمة والاعتداء على العرض والخطف.<br>5- المخدرات والأسلحة والإرهاب."]
+      ]
+    },
+    farq_solh_tasaloh: {
+      title: "الفرق الإجرائي السريع",
+      rows: [
+        ["الصلح", "عقد ثنائي بين المجني عليه والمتهم (يمتد لما بعد الحكم البات في الجنح)."],
+        ["التصالح", "يتم مع الدولة مقابل سداد الغرامة أو رد المال العام."],
+        ["التنازل", "إرادة منفردة من المجني عليه في جرائم الشكوى، يجوز في أي حالة تكون عليها الدعوى ولو بعد صدور حكم بات (م 12)."]
+      ]
+    },
+    talaq_ghiabi: {
+      title: "1. الطلاق الغيابي من الزوج",
+      rows: [
+        ["مؤخر الصداق", "يستحق وفق العقد."],
+        ["نفقة العدة", "للمعتدة المستحقة."],
+        ["نفقة المتعة", "تستحق إذا وقع الطلاق دون رضاها وبشروطها."],
+        ["القائمة والشبكة", "ملك من يثبت ملكيته."],
+        ["ملاحظة حاسمة", "لا يرد شيء للزوج."]
+      ]
+    },
+    talaq_ibra_khol: {
+      title: "الطلاق على الإبراء والخلع",
+      rows: [
+        ["الطلاق على الإبراء (حالة 3)", "مؤخر الصداق ونفقة العدة والمتعة: حسب الإبراء. القائمة والشبكة: حسب الاتفاق. (لا يُفترض التنازل)."],
+        ["الخلع (حالة 4)", "مؤخر الصداق: ترد الزوجة ما قبضته. نفقة العدة والمتعة: تسقط. القائمة والشبكة: حسب الملكية. (لا تسقط حقوق الصغار)."]
+      ]
+    },
+    talaq_qabl_dokhol: {
+      title: "6. الطلاق قبل الدخول",
+      rows: [
+        ["مؤخر الصداق", "نصف المهر عند الزوج."],
+        ["نفقة العدة والمتعة", "لا عدة، ولا متعة."],
+        ["القائمة والشبكة", "تسترد ما أحضرته وترد الشبكة."],
+        ["ملاحظة حاسمة", "حسب سبب الفرقة."]
+      ]
+    },
+    tatliq_darar_sheqaq: {
+      title: "التطليق للضرر أو الشقاق",
+      rows: [
+        ["التطليق للضرر / عدم الإنفاق / الغيبة / الحبس (حالة 2)", "مؤخر الصداق: يستحق وفق الحكم. العدة: وفق سبب الحكم. المتعة: ليست تلقائية. القائمة والشبكة: حسب الواقعة. (لا تسقط بالرفع)."],
+        ["التطليق للشقاق واستحكام النفور (حالة 5)", "مؤخر الصداق والعدة: وفق تقرير الحكمين. المتعة: قد تستحق. القائمة والشبكة: تأخذها الزوجة. (تختلف النتيجة حسب التقرير)."]
+      ]
+    },
+    tatliq_aib_faskh: {
+      title: "التطليق للعيب وفسخ العقد لبطلان",
+      rows: [
+        ["التطليق للعيب (حالة 7)", "مؤخر الصداق والعدة: وفق الدخول ونوع العيب. المتعة: تتوقف على السبب. القائمة: تأخذها. (لا قاعدة ثابتة)."],
+        ["فسخ العقد لبطلان (حالة 8)", "مؤخر الصداق: مهر المثل (إن وُجد). العدة: وفق صحة العقد. المتعة: لا تستحق غالباً. القائمة: تسترد منقولاتها. (حسب حسن النية)."]
+      ]
+    },
+    wafat_zawg: {
+      title: "9. وفاة الزوج",
+      rows: [
+        ["مؤخر الصداق", "دَيْن في التركة يُسدد قبل التقسيم."],
+        ["نفقة العدة والمتعة", "لا عدة وفاة (تعتد عدة الوفاة شرعاً بلا نفقة)، ولا متعة."],
+        ["القائمة والشبكة", "ملك خالص لها، وترث نصيبها الشرعي في التركة."]
+      ]
+    },
+    nafaqat_sighar: {
+      title: "حقوق الصغار (لا تسقط بالخلع أو الإبراء)",
+      rows: [
+        ["نفقة الصغار", "طعام وكسوة ومسكن وعلاج وتعليم بحسب الأحوال ويسار الأب."],
+        ["نفقة الابن", "تستمر حتى سن 15 سنة إذا لم يكن له مال أو كسب (وتمتد للتعليم)."],
+        ["نفقة البنت", "تستمر حتى الزواج أو الكسب."],
+        ["مصروفات التعليم والعلاج", "تُقدر حسب الحاجة ويسار الملزم."]
+      ]
+    },
+    maskan_hadana_ogoor: {
+      title: "مسكن الحضانة وأجور الحضانة والرضاعة",
+      rows: [
+        ["مسكن الحضانة", "يُقدر وفق ظروف الحضانة وحكم المحكمة (أو أجر مسكن)."],
+        ["أجر الحضانة", "يُستحق بعد انتهاء العدة وفق شروطه."],
+        ["أجر الرضاعة", "يُستحق لمدة الحولين عند توافر شروطه."]
+      ]
+    },
+    qawaed_zahabia_osra: {
+      title: "القواعد الذهبية وتصحيح المفاهيم",
+      rows: [
+        ["1. مسكن الحضانة", "لا يُجمع عن ذات الفترة بين مسكن الحضانة وأجر المسكن، ويُراعي حكم المحكمة والاختيار."],
+        ["2. الزوجية والعدة", "نفقة الزوجية ونفقة العدة تتفقان بفترتين مختلفتين، ويُمنع ازدواج المطالبة عن ذات المدة."],
+        ["3. أجر الحضانة", "أجر الحضانة يبدأ بعد انتهاء العدة."],
+        ["4. سن الحضانة", "عند بلوغ الصغير 15 عاماً تنتهي حضانة النساء كأصل، ويُخير القاضي في البقاء معها دون أجر حتى سن الرشد أو زواج البنت."],
+        ["5. زواج الحاضنة", "زواج الحاضنة لا يعني في كل حالة إسقاط الحضانة فوراً."]
+      ]
+    },
+    idafat_mohima_osra: {
+      title: "إضافات قانونية هامة في الأسرة",
+      rows: [
+        ["الولاية والرؤية", "• التفريق بين الحضانة والولاية التعليمية والمالية.<br>• حق الرؤية والاستضافة وفق القانون والحكم."],
+        ["الإثبات والتقدير", "• إثبات الملكية والفواتير والقائمة مهم.<br>• نفقة الصغار مستقلة عن حقوق الأم الزوجية.<br>• تقدير النفقات يتأثر بدخل الأب والأدلة."]
+      ]
+    }
+  };
+
+(function(){
+  var order=['talaq_ghiabi','talaq_ibra_khol','talaq_qabl_dokhol','tatliq_darar_sheqaq','tatliq_aib_faskh','wafat_zawg'],rows=[];
+  order.forEach(function(k){
+    var it=legalData[k];
+    if(it.rows.length>1&&/\(حالة/.test(it.rows[0][0])){it.rows.forEach(function(r){rows.push([r[0],r[1]]);});}
+    else{rows.push([it.title,it.rows.map(function(r){return r[0]+': '+r[1];}).join(' — ')]);}
+  });
+  legalData.compare_divorce={title:'مقارنة حالات الطلاق والتطليق',rows:rows};
+})();
+
+var C3="لا تُقبل الشكوى بعد ثلاثة أشهر من يوم علم المجني عليه بالجريمة وبمرتكبها (م 3). ويجوز لمن قدم الشكوى التنازل عنها في أي وقت إلى أن يصدر في الدعوى حكم نهائي وتنقضي الدعوى بالتنازل (م 10). والتنازل عن أحد المتهمين تنازل للباقين، ولا ينتقل حق التنازل للورثة إلا في الزنا. أما التنازل ولو بعد صيرورة الحكم باتاً مع وقف التنفيذ فمن أحكام القانون الجديد (م 12).";
+var S1="الصلح جائز في أي حالة كانت عليها الدعوى وبعد صيرورة الحكم باتاً، في الجنح والمخالفات المحددة حصراً في م 18 مكرراً (أ) إجراءات (المعدلة بالقانون 145 لسنة 2006)، ومنها م 238 و241 و242 و244 و265 و336 و341 و354 عقوبات. وتأمر النيابة بوقف تنفيذ العقوبة إذا حصل الصلح أثناء التنفيذ (والجديد: قبل التنفيذ أو أثناءه).";
+var procNow={
+ sab_alani:C3,qazf_alani:C3,sab_ghair_alani:C3,taan_aarad:C3,haq_tanazol:C3,qaid_shakwa_zena:C3,tanazol_waqf_zena:C3,solh_sheek_shakwa:C3,
+ ihanat_haiat:"لا ترفع الدعوى ولا يتخذ فيها إجراء إلا بطلب كتابي من الهيئة أو رئيس المصلحة المجني عليها (م 9/1 إجراءات، وفي الجديد م 10).",
+ sab_mowazaf:"يجوز اتخاذ إجراءات التحقيق دون شكوى إذا كان المجني عليه موظفاً عاماً أو ذا صفة نيابية أو مكلفاً بخدمة عامة والجريمة بسبب الوظيفة (م 9/2 إجراءات، وفي الجديد م 11/2)، وله التنازل (م 10، وفي الجديد م 12).",
+ solh_qatl_darb:S1,solh_nasb_itlaf:S1,
+ tasaloh_mal_aam:"التصالح في جرائم المال العام (الباب الرابع من الكتاب الثاني عقوبات) مقرر بالمادة 18 مكرراً (ب) إجراءات، المضافة بالقانون 16 لسنة 2015.",
+ tasaloh_mokhalfat:"م 18 مكرراً إجراءات: نفس حكم المادة 20 الجديدة. التصالح جائز في المخالفات والجنح التي لا يعاقب عليها وجوباً بغير الغرامة أو يعاقب عليها جوازياً بالحبس حتى 6 أشهر، بدفع ثلث الحد الأقصى للغرامة قبل رفع الدعوى، أو ثلثيه أو الحد الأدنى أيهما أكثر بعد رفعها وقبل الحكم في الموضوع. فلا فرق جوهرياً بين الساري والجديد هنا.",
+ jenayat_takhfif:"الصلح في القانون الساري محصور في م 18 مكرراً (أ) (جنح ومخالفات بعينها) ولا يشمل هذه الجنايات. تنبيه: نشرت صحف أن محكمة النقض طبقت في أبريل 2026 النص الجديد على واقعة تصالح باعتباره الأصلح للمتهم، فراجع الأحكام المنشورة قبل الاعتماد.",
+ tahqiq_fawri:"م 24 إجراءات (في الجديد م 27): يقبل مأمور الضبط البلاغات والشكاوى ويرسلها فوراً للنيابة، ويحرر محاضر موقعة بوقت الإجراء ومكانه. الجديد أضاف إثبات الرقم القومي للمتهم. (والبحث عن الجرائم وجمع الاستدلالات في الساري م 21، وفي الجديد م 24).",
+ farq_solh_tasaloh:"الصلح: م 18 مكرراً (أ). التصالح: م 18 و18 مكرراً (مخالفات وجنح بالغرامة) وم 18 مكرراً (ب) (المال العام). والتنازل: م 3 و10 في القانون الساري."
+};
+function rowsFor(k){var r=legalData[k].rows,p=procNow[k];if(!p)return r;return [["✅ الساري حالياً (إجراءات 150 لسنة 1950)",p],["🕒 القانون الجديد 174 لسنة 2025","لم يبدأ سريانه بعد، ويبدأ العمل به في 1 أكتوبر 2027 (ق 160 لسنة 2026). أرقام مواد الإجراءات في بقية هذه البطاقة هي أرقام القانون الجديد."]].concat(r);}
+var currentItemKey='',navList=[],navPos=0,modalOpen=false,pushed=false,lastTab='tab1',meta={},idx={};
+var tabLabels={tab1:'السب والقذف',tab2:'الآداب والحياء',tab3:'الصلح والتنازل',tab4:'الأسرة والطلاق'};
+function $(id){return document.getElementById(id);}
+function plain(h){return h.replace(/<br>/g,'\n');}
+function norm(s){
+  return (s||'').replace(/[\u0660-\u0669]/g,function(c){return String(c.charCodeAt(0)-1632);})
+    .replace(/[\u064B-\u0652\u0640]/g,'').replace(/[أإآ]/g,'ا').replace(/ة/g,'ه').replace(/ى/g,'ي').toLowerCase();
+}
+function store(name,def){try{var r=localStorage.getItem(name);return r?JSON.parse(r):def;}catch(e){return def;}}
+function save(name,v){try{localStorage.setItem(name,JSON.stringify(v));}catch(e){}}
+function toast(m){var t=$('toast');t.textContent=m;t.className='show';clearTimeout(toast.t);toast.t=setTimeout(function(){t.className='';},1800);}
+
+/* index built from the page itself */
+Array.prototype.forEach.call(document.querySelectorAll('.tab-panel[id^="tab"] .crime-btn'),function(b){
+  var k=b.getAttribute('onclick').match(/'([^']+)'/)[1],it=legalData[k];
+  if(!it)return;
+  var name=b.querySelector('.crime-name').textContent,art=b.querySelector('.crime-art').textContent;
+  meta[k]={name:name,art:art,tab:tabLabels[b.closest('.tab-panel').id]};
+  idx[k]=norm(name+' '+art+' '+it.title+' '+it.rows.map(function(r){return r[0]+' '+plain(r[1]);}).join(' '));
+});
+
+/* theme */
+function applyTheme(t){document.documentElement.setAttribute('data-theme',t);var b=document.getElementById('themeBtn');if(b)b.textContent=t==='dark'?'☀':'☾';}
+function toggleTheme(){var t=document.documentElement.getAttribute('data-theme')==='dark'?'light':'dark';applyTheme(t);}
+applyTheme('light');
+
+/* tabs, search, favourites */
+function setActive(id){Array.prototype.forEach.call(document.querySelectorAll('.tab-btn'),function(b){b.classList.toggle('active',b.getAttribute('data-tab')===id);});}
+function showPanel(id){Array.prototype.forEach.call(document.querySelectorAll('.tab-panel'),function(p){p.classList.toggle('active',p.id===id);});}
+function openTab(id){lastTab=id;$('q').value='';setActive(id);showPanel(id);if(id==='fav')renderFav();window.scrollTo(0,0);}
+function renderList(box,keys){
+  box.innerHTML='';
+  keys.forEach(function(k){
+    var m=meta[k];if(!m)return;
+    var d=document.createElement('div');d.className='crime-btn';d.tabIndex=0;d.setAttribute('role','button');
+    d.innerHTML='<span class="crime-name"></span><span class="crime-art"></span>';
+    d.querySelector('.crime-name').innerHTML=m.name+'<span class="crime-tab">'+m.tab+'</span>';
+    d.querySelector('.crime-art').textContent=m.art;
+    d.onclick=function(){openCard(k,keys);};
+    d.onkeydown=function(e){if(e.key==='Enter'||e.key===' '){e.preventDefault();openCard(k,keys);}};
+    box.appendChild(d);
+  });
+}
+function doSearch(){
+  var q=norm($('q').value.trim());
+  if(!q){setActive(lastTab);showPanel(lastTab);return;}
+  var words=q.split(/\s+/),keys=Object.keys(idx).filter(function(k){return words.every(function(w){return idx[k].indexOf(w)>-1;});});
+  setActive(null);showPanel('results');
+  $('resCount').textContent=keys.length?keys.length+' نتيجة':'لا توجد نتائج. جرّب رقم المادة أو كلمة أقصر، مثل «خلع» أو «306».';
+  renderList($('resList'),keys);
+}
+$('q').addEventListener('input',doSearch);
+function renderFav(){
+  var f=store('legal_guide_favs',[]).filter(function(k){return meta[k];});
+  if(!f.length){$('favList').innerHTML='<div class="empty">لا توجد بنود مفضلة بعد. افتح أي بند واضغط على النجمة ☆ لحفظه هنا.</div>';return;}
+  renderList($('favList'),f);
+}
+function isFav(k){return store('legal_guide_favs',[]).indexOf(k)>-1;}
+function toggleFav(){
+  var f=store('legal_guide_favs',[]),i=f.indexOf(currentItemKey);
+  if(i>-1){f.splice(i,1);toast('اتشالت من المفضلة');}else{f.push(currentItemKey);toast('اتضافت للمفضلة');}
+  save('legal_guide_favs',f);paintFav();
+}
+function paintFav(){var b=$('favBtn'),on=isFav(currentItemKey);b.textContent=on?'★':'☆';b.className='fav-btn'+(on?' on':'');}
+
+/* modal */
+function siblingKeys(key){
+  var el=document.querySelector('.crime-btn[onclick="openCard(\''+key+'\')"]'),p=el&&el.closest('.tab-panel');
+  if(!p)return [key];
+  return Array.prototype.map.call(p.querySelectorAll('.crime-btn'),function(b){return b.getAttribute('onclick').match(/'([^']+)'/)[1];});
+}
+function showCard(key){
+  var item=legalData[key];currentItemKey=key;
+  $('modalTitle').textContent=item.title;
+  $('modalArt').textContent=meta[key]?meta[key].art:'';
+  $('modalPos').textContent=navList.length>1?(navPos+1)+' من '+navList.length:'';
+  var hp=!!procNow[key];$('modalTableBody').innerHTML=rowsFor(key).map(function(r,i){return '<tr'+(hp&&i<2?' class="'+(i?'new-row':'now-row')+'"':'')+'><td class="detail-label">'+r[0]+'</td><td>'+r[1]+'</td></tr>';}).join('');
+  $('prevBtn').disabled=navPos<=0;$('nextBtn').disabled=navPos>=navList.length-1;
+  paintFav();renderNotes();
+}
+function openCard(key,list){
+  if(!legalData[key])return;
+  navList=list||siblingKeys(key);navPos=Math.max(0,navList.indexOf(key));
+  showCard(key);
+  $('modalOverlay').classList.add('open');document.body.style.overflow='hidden';$('modalScroll').scrollTop=0;
+  if(!modalOpen){modalOpen=true;try{history.pushState({m:1},'');pushed=true;}catch(e){pushed=false;}}
+}
+function step(d){var p=navPos+d;if(p<0||p>=navList.length)return;navPos=p;showCard(navList[p]);$('modalScroll').scrollTop=0;}
+function hideModal(){modalOpen=false;pushed=false;$('modalOverlay').classList.remove('open');document.body.style.overflow='';if(lastTab==='fav'&&!$('q').value)renderFav();}
+function closeCard(){if(!modalOpen)return;if(pushed){history.back();}else{hideModal();}}
+function closeBg(e){if(e.target.id==='modalOverlay')closeCard();}
+window.addEventListener('popstate',function(){if(modalOpen)hideModal();});
+document.addEventListener('keydown',function(e){
+  if(!modalOpen)return;
+  if(e.key==='Escape'){closeCard();return;}
+  if(e.target.tagName==='INPUT')return;
+  if(e.key==='ArrowLeft')step(1);else if(e.key==='ArrowRight')step(-1);
+});
+(function(){
+  var sx=0,sy=0,el=$('modalScroll');
+  el.addEventListener('touchstart',function(e){sx=e.touches[0].clientX;sy=e.touches[0].clientY;},{passive:true});
+  el.addEventListener('touchend',function(e){
+    var dx=e.changedTouches[0].clientX-sx,dy=e.changedTouches[0].clientY-sy;
+    if(Math.abs(dx)>90&&Math.abs(dy)<45)step(dx<0?1:-1);
+  },{passive:true});
+})();
+
+/* copy */
+function copyText(t,msg){
+  function fb(){var ta=document.createElement('textarea');ta.value=t;document.body.appendChild(ta);ta.select();try{document.execCommand('copy');toast(msg);}catch(e){toast('تعذر النسخ');}document.body.removeChild(ta);}
+  if(navigator.clipboard&&navigator.clipboard.writeText){navigator.clipboard.writeText(t).then(function(){toast(msg);},fb);}else{fb();}
+}
+function copyCard(){
+  var it=legalData[currentItemKey];
+  copyText('⚖️ '+it.title+'\n'+rowsFor(currentItemKey).map(function(r){return '• '+r[0]+': '+plain(r[1]);}).join('\n')+'\n\n— المحامي أحمد حسام 01094011592','تم النسخ');
+}
+function copyNotes(){
+  var s=store('legal_guide_notes',{}),out=[];
+  Object.keys(s).forEach(function(k){if(legalData[k]&&s[k].length)out.push(legalData[k].title+':\n'+s[k].map(function(n){return '- '+n;}).join('\n'));});
+  if(!out.length){toast('لا توجد ملاحظات محفوظة');return;}
+  copyText(out.join('\n\n'),'تم نسخ الملاحظات');
+}
+
+/* notes (same storage key as before, so old notes are kept) */
+function renderNotes(){
+  var listEl=$('notesList');listEl.innerHTML='';
+  var notes=store('legal_guide_notes',{})[currentItemKey]||[];
+  notes.forEach(function(n,i){
+    var li=document.createElement('li');li.className='note-item';
+    var sp=document.createElement('span');sp.textContent=n;
+    var del=document.createElement('button');del.type='button';del.className='note-del-btn';del.textContent='حذف';
+    del.onclick=function(){deleteNote(i);};
+    li.appendChild(sp);li.appendChild(del);listEl.appendChild(li);
+  });
+}
+function addNote(){
+  var input=$('noteInput'),val=input.value.trim();
+  if(!val||!currentItemKey)return;
+  var s=store('legal_guide_notes',{});(s[currentItemKey]=s[currentItemKey]||[]).push(val);
+  save('legal_guide_notes',s);input.value='';renderNotes();
+}
+function deleteNote(i){var s=store('legal_guide_notes',{});if(s[currentItemKey]){s[currentItemKey].splice(i,1);save('legal_guide_notes',s);renderNotes();}}
+$('noteInput').addEventListener('keydown',function(e){if(e.key==='Enter'){e.preventDefault();addNote();}});
+</script>
+</body>
+</html>
